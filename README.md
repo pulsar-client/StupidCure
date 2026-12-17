@@ -1,3 +1,10 @@
+This is the official mod for StupidApocalypse!
+
+
+
+
+
+
 
 Installation information
 =======
