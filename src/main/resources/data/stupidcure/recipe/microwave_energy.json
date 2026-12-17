@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["CPC", "NRN", " M "],
+  "key": {
+    "C": {"item": "stupidcure:cursed_ash"},
+    "N": {"item": "stupidcure:nether_star_fragment"},
+    "P": {"item": "minecraft:blaze_powder"},
+    "M": {"item": "minecraft:magma_cream"},
+    "R": {"item": "minecraft:redstone_block"}
+  },
+  "result": {"id": "stupidcure:microwave_energy", "count": 1}
+}
