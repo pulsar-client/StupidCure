@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SES", "N N", "GBA"],
+  "key": {
+    "S": {"item": "stupidcure:ancient_spores"},
+    "N": {"item": "stupidcure:nether_star_fragment"},
+    "E": {"item": "minecraft:echo_shard"},
+    "G": {"item": "minecraft:glow_ink_sac"},
+    "A": {"item": "minecraft:amethyst_shard"},
+    "B": {"item": "minecraft:glass_bottle"}
+  },
+  "result": {"id": "stupidcure:brain_juice", "count": 1}
+}
