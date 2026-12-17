@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GBG", "CDC", "III"],
+  "key": {
+    "G": {"item": "minecraft:glass"},
+    "B": {"item": "minecraft:brewing_stand"},
+    "C": {"item": "minecraft:copper_block"},
+    "D": {"item": "minecraft:dispenser"},
+    "I": {"item": "minecraft:iron_block"}
+  },
+  "result": {"id": "stupidcure:mistifier", "count": 1}
+}
