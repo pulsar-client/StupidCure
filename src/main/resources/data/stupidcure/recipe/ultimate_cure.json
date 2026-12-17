@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["AZA", "BTM", "GSG"],
+  "key": {
+    "Z": {"item": "stupidcure:zombie_goop"},
+    "B": {"item": "stupidcure:brain_juice"},
+    "M": {"item": "stupidcure:microwave_energy"},
+    "S": {"item": "stupidcure:grandmas_soup"},
+    "T": {"item": "minecraft:totem_of_undying"},
+    "A": {"item": "minecraft:golden_apple"},
+    "G": {"item": "minecraft:glass_bottle"}
+  },
+  "result": {"id": "stupidcure:ultimate_cure", "count": 1}
+}
