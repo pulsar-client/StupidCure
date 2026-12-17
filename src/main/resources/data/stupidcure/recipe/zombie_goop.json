@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["SBS", "H F", "SUS"],
+  "key": {
+    "S": {"item": "stupidcure:fresh_zombie_sludge"},
+    "B": {"item": "minecraft:slime_ball"},
+    "H": {"item": "minecraft:honey_bottle"},
+    "F": {"item": "minecraft:fermented_spider_eye"},
+    "U": {"item": "minecraft:sugar"}
+  },
+  "result": {"id": "stupidcure:zombie_goop", "count": 1}
+}
