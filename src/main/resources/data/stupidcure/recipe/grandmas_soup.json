@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["PHG", " D ", "MWK"],
+  "key": {
+    "H": {"item": "stupidcure:suspiciously_fresh_herb"},
+    "D": {"item": "minecraft:dragon_egg"},
+    "P": {"item": "minecraft:poisonous_potato"},
+    "K": {"item": "minecraft:cake"},
+    "G": {"item": "minecraft:golden_carrot"},
+    "M": {"item": "minecraft:milk_bucket"},
+    "W": {"item": "minecraft:bowl"}
+  },
+  "result": {"id": "stupidcure:grandmas_soup", "count": 1}
+}
