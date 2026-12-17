@@ -1,0 +1,5 @@
+{
+  "type": "stupidcure:fragment_blasting",
+  "ingredient": {"item": "minecraft:nether_star"},
+  "result": {"id": "stupidcure:nether_star_fragment", "count": 4}
+}
